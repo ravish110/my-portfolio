@@ -5,7 +5,6 @@ import Hero from './components/Hero';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
-import NotificationSection from './components/NotificationSection';
 import Footer from './components/Footer';
 import UploadCv from './components/UploadCv';
 import { usePdfSync } from './hooks/usePdfSync';
