@@ -16,7 +16,7 @@ const HomePage = () => (
     <Container className="py-5">
       <Skills />
       <Experience />
-      <NotificationSection />
+      {/* <NotificationSection /> */}
       <Contact />
     </Container>
   </main>
